@@ -1,0 +1,70 @@
+/* WEI hero A and Codrops Calypso */
+.hero{position:relative;overflow:hidden;container-type:inline-size;min-height:570px;display:flex;flex-direction:column;isolation:isolate}.nav{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:24px 4.5%;gap:16px;font-size:12px}.brand{font-weight:900;letter-spacing:-.08em;font-size:23px}.navlinks{display:flex;gap:25px;align-items:center}.navlinks a:last-child{border-bottom:1px solid;padding-bottom:4px}.eyebrow{font-size:10px;letter-spacing:.18em;text-transform:uppercase}.hero h1{margin:0;font-weight:600;letter-spacing:-.07em;line-height:.96}.hero p{line-height:1.55;max-width:315px;margin:18px 0 24px}.actions{display:flex;gap:18px;align-items:center;flex-wrap:wrap}.cta{display:inline-block;border:1px solid currentColor;padding:13px 20px;font-size:12px;font-weight:600}.sub{font-size:12px;border-bottom:1px solid currentColor;padding:4px 0}.foot{position:absolute;bottom:19px;left:4.5%;right:4.5%;display:flex;justify-content:space-between;font-size:10px;letter-spacing:.08em;opacity:.65}.guitar{position:absolute;z-index:-1;overflow:visible;filter:drop-shadow(0 22px 18px #24170435)}.a{background:#e5dfd4;color:#292723;min-height:620px}.a .content{padding:42px 4.5% 0}.a h1{font-size:8.1cqw}.a h1 em{font-family:Georgia,serif;font-weight:400}.a .guitar{width:91%;left:4.5%;top:35%;transform:rotate(-8deg)}.a .bottomcopy{position:absolute;bottom:56px;left:4.5%;right:4.5%;display:flex;justify-content:space-between;align-items:flex-end}.a p{margin:0}.a .cta{background:#2b2926;color:white;border-color:#2b2926}
+.button--calypso {
+	overflow: hidden;
+	font-family: freight-display-pro, serif;
+	font-size: 1.15rem;
+	border-radius: 0.85rem;
+	color: #fff;
+}
+
+.button--calypso span {
+	display: block;
+	position: relative;
+	mix-blend-mode: difference;
+	z-index: 10;
+}
+
+.button--calypso:hover span {
+	animation: MoveScaleUpInitial 0.3s forwards, MoveScaleUpEnd 0.3s forwards 0.3s;
+}
+
+@keyframes MoveScaleUpInitial {
+	to {
+		transform: translate3d(0,-105%,0) scale3d(1,2,1);
+		opacity: 0;
+	}
+}
+
+@keyframes MoveScaleUpEnd {
+	from {
+		transform: translate3d(0,100%,0) scale3d(1,2,1);
+		opacity: 0;
+	}
+	to {
+		transform: translate3d(0,0,0);
+		opacity: 1;
+	}
+}
+
+.button--calypso::before {
+	content: '';
+	background: #000;
+	width: 120%;
+	height: 0;
+	padding-bottom: 120%;
+	top: -110%;
+	left: -10%;
+	border-radius: 50%;
+	transform: translate3d(0,68%,0) scale3d(0,0,0);
+}
+
+.button--calypso:hover::before {
+	transform: translate3d(0,0,0) scale3d(1,1,1);
+	transition: transform 0.4s cubic-bezier(0.1, 0, 0.3, 1);
+}
+
+.button--calypso::after {
+	content: '';
+	background: #000;
+	transform: translate3d(0,-100%,0);
+	transition: transform 0.4s cubic-bezier(0.1, 0, 0.3, 1);
+}
+
+.button--calypso:hover::after {
+	transform: translate3d(0,0,0);
+	transition-duration: 0.05s;
+	transition-delay: 0.4s;
+	transition-timing-function: linear;
+}
+
